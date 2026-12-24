@@ -1,0 +1,7 @@
+Flask
+Flask-SQLAlchemy
+Flask-Mail
+itsdangerous
+werkzeug
+gunicorn
+python-dotenv
